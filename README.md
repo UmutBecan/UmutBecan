@@ -69,11 +69,8 @@ Rule-based scoring: the same DNS answers give the same score; no model guesses a
 
 - `agent-operating-model`: Merge pull request #2 from UmutBecan/fix/audit-chain-append-lock
 - `agent-operating-model`: fix(audit): lock a sidecar file so verify cannot fail during appends
-- `security-operations-toolkit`: docs: date v1.2.0 changelog; mark example domains as ones to replace
-- `enterprise-infrastructure-lab`: chore: git-ignore restore evidence records and document host/operator fields
-- `agent-operating-model`: feat: policy-as-code for command tiers, adversarial bypass corpus and replay harness
 
-_Last refreshed: 2026-11-19 14:50 UTC · public data only · [how](scripts/sync-profile.mjs)_
+_Last refreshed: 2026-11-24 03:33 UTC · public data only · [how](scripts/sync-profile.mjs)_
 <!-- END_DYNAMIC_PORTFOLIO -->
 
 ---
