@@ -67,10 +67,9 @@ Rule-based scoring: the same DNS answers give the same score; no model guesses a
 
 ### Current engineering focus (last 7 days)
 
-- `agent-operating-model`: Merge pull request #2 from UmutBecan/fix/audit-chain-append-lock
-- `agent-operating-model`: fix(audit): lock a sidecar file so verify cannot fail during appends
+- No public commits in the last 7 days; most work happens in private product repositories.
 
-_Last refreshed: 2026-11-26 01:15 UTC · public data only · [how](scripts/sync-profile.mjs)_
+_Last refreshed: 2026-11-26 15:55 UTC · public data only · [how](scripts/sync-profile.mjs)_
 <!-- END_DYNAMIC_PORTFOLIO -->
 
 ---
