@@ -63,14 +63,14 @@ Rule-based scoring: the same DNS answers give the same score; no model guesses a
 ### Live status and activity
 
 - [Korantix](https://korantix.io): 🟢 Operational · HTTP 200 on `/api/health`
-- Public commits in the last 30 days: **48** · languages by code size: Python 53% · JavaScript 47%
+- Public commits in the last 30 days: **45** · languages by code size: Python 53% · JavaScript 47%
 
 ### Current engineering focus (last 7 days)
 
 - `agent-operating-model`: Merge pull request #2 from UmutBecan/fix/audit-chain-append-lock
 - `agent-operating-model`: fix(audit): lock a sidecar file so verify cannot fail during appends
 
-_Last refreshed: 2026-11-25 16:21 UTC · public data only · [how](scripts/sync-profile.mjs)_
+_Last refreshed: 2026-11-26 01:15 UTC · public data only · [how](scripts/sync-profile.mjs)_
 <!-- END_DYNAMIC_PORTFOLIO -->
 
 ---
