@@ -63,13 +63,13 @@ Rule-based scoring: the same DNS answers give the same score; no model guesses a
 ### Live status and activity
 
 - [Korantix](https://korantix.io): 🟢 Operational · HTTP 200 on `/api/health`
-- Public commits in the last 30 days: **45** · languages by code size: Python 53% · JavaScript 47%
+- Public commits in the last 30 days: **28** · languages by code size: Python 53% · JavaScript 47%
 
 ### Current engineering focus (last 7 days)
 
 - No public commits in the last 7 days; most work happens in private product repositories.
 
-_Last refreshed: 2026-11-26 15:55 UTC · public data only · [how](scripts/sync-profile.mjs)_
+_Last refreshed: 2026-11-27 01:13 UTC · public data only · [how](scripts/sync-profile.mjs)_
 <!-- END_DYNAMIC_PORTFOLIO -->
 
 ---
