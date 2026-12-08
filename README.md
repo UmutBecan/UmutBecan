@@ -63,13 +63,17 @@ Rule-based scoring: the same DNS answers give the same score; no model guesses a
 ### Live status and activity
 
 - [Korantix](https://korantix.io): 🟢 Operational · HTTP 200 on `/api/health`
-- Public commits in the last 30 days: **24** · languages by code size: Python 53% · JavaScript 47%
+- Public commits in the last 30 days: **39** · languages by code size: Python 64% · JavaScript 36%
 
 ### Current engineering focus (last 7 days)
 
-- No public commits in the last 7 days; most work happens in private product repositories.
+- `agent-operating-model`: Merge pull request #7 from UmutBecan/fix/grep-directory-secrets
+- `agent-operating-model`: fix(hook): close the 13 findings of the 0.3.1 pre-release review
+- `agent-operating-model`: fix(hook): Grep over a directory asks when a secret file lies below it (0.3.1)
+- `agent-operating-model`: Merge pull request #6 from UmutBecan/test/archive-limits
+- `agent-operating-model`: test: cover the archive time, size and member caps, the glob bound and MCP input caps
 
-_Last refreshed: 2026-11-27 15:44 UTC · public data only · [how](scripts/sync-profile.mjs)_
+_Last refreshed: 2026-12-08 05:51 UTC · public data only · [how](scripts/sync-profile.mjs)_
 <!-- END_DYNAMIC_PORTFOLIO -->
 
 ---
