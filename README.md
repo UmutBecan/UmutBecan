@@ -34,7 +34,7 @@ Planning a Microsoft 365 migration or reviewing a domain's email security? [Mess
 | [security-operations-toolkit](https://github.com/UmutBecan/security-operations-toolkit) | IT and DevOps teams that want a scriptable answer to "is anything obviously wrong with this domain?" | Scan a list of domains and get SARIF for GitHub code scanning: `--file domains.txt --format sarif`. Covers SPF, DMARC (RFC 9989), MTA-STS, TLS-RPT, DKIM by selector, TLS and HTTP headers. |
 | [it-leadership-playbooks](https://github.com/UmutBecan/it-leadership-playbooks) | IT managers who plan migrations, audits and budgets and do not want to start from a blank page | Open the [Microsoft 365 Weekend Migration Kit](https://github.com/UmutBecan/it-leadership-playbooks/tree/main/kits/microsoft-365-weekend-migration) and compute your batch plan and latest go/no-go time from rehearsal throughput. |
 | [enterprise-infrastructure-lab](https://github.com/UmutBecan/enterprise-infrastructure-lab) | Infrastructure engineers who need designs that show how they are tested and operated | Run a [restore drill](https://github.com/UmutBecan/enterprise-infrastructure-lab#run-a-restore-drill) that measures RTO and RPO against targets and writes a sealed evidence record an auditor can verify. |
-| [agent-operating-model](https://github.com/UmutBecan/agent-operating-model) | Teams using AI coding agents who need approvals, cost limits and a way to block risky commands | Copy the [Claude Code permissions demo](https://github.com/UmutBecan/agent-operating-model/tree/main/examples/claude-code-permissions): policy as code, tested against 185 bypass attempts. |
+| [agent-operating-model](https://github.com/UmutBecan/agent-operating-model) | Teams using AI coding agents who need approvals, cost limits and a way to block risky commands | Copy the [Claude Code permissions demo](https://github.com/UmutBecan/agent-operating-model/tree/main/examples/claude-code-permissions): policy as code, replayed against 229 bypass attempts on every change (0 false allows, 221 tests in v0.3.1). It also judges MCP tool calls, secret-file reads and the contents of archives and patches. |
 
 ---
 
@@ -75,6 +75,12 @@ Rule-based scoring: the same DNS answers give the same score; no model guesses a
 
 _Last refreshed: 2026-12-08 05:51 UTC · public data only · [how](scripts/sync-profile.mjs)_
 <!-- END_DYNAMIC_PORTFOLIO -->
+
+---
+
+## Outside contributions
+
+- [mattabate/life-distributable](https://github.com/mattabate/life-distributable): reported a backup restore drill that never re-ran after setup ([#312](https://github.com/mattabate/life-distributable/issues/312), fixed in v1.5.4) and audit-trail rows written outside the state change's transaction ([#324](https://github.com/mattabate/life-distributable/issues/324), fixed in v1.6.4).
 
 ---
 
