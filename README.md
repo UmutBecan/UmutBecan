@@ -63,17 +63,17 @@ Rule-based scoring: the same DNS answers give the same score; no model guesses a
 ### Live status and activity
 
 - [Korantix](https://korantix.io): 🟢 Operational · HTTP 200 on `/api/health`
-- Public commits in the last 30 days: **43** · languages by code size: Python 64% · JavaScript 36%
+- Public commits in the last 30 days: **45** · languages by code size: Python 64% · JavaScript 36%
 
 ### Current engineering focus (last 7 days)
 
+- `it-leadership-playbooks`: Merge pull request #1 from UmutBecan/chore/ci-hardening-2026-12-11
 - `enterprise-infrastructure-lab`: Merge pull request #1 from UmutBecan/chore/ci-hardening-2026-12-11
 - `security-operations-toolkit`: Merge pull request #1 from UmutBecan/chore/ci-pin-and-readme-2026-12-11
+- `it-leadership-playbooks`: chore(ci): least-privilege token, pinned actions, timeout
 - `enterprise-infrastructure-lab`: chore(ci): least-privilege token, pinned actions, timeout
-- `security-operations-toolkit`: chore(ci): pin actions to SHAs, add timeout; docs: drop stale v1.1.0 tag note
-- `agent-operating-model`: Merge pull request #7 from UmutBecan/fix/grep-directory-secrets
 
-_Last refreshed: 2026-12-11 00:19 UTC · public data only · [how](scripts/sync-profile.mjs)_
+_Last refreshed: 2026-12-11 04:55 UTC · public data only · [how](scripts/sync-profile.mjs)_
 <!-- END_DYNAMIC_PORTFOLIO -->
 
 ---
