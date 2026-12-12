@@ -47,10 +47,10 @@ Enter a domain and get a deterministic score, the one finding to fix first, who 
 ```mermaid
 flowchart LR
   U[Browser] --> W["Next.js App Router<br/>TypeScript · EN/TR<br/>Fly.io, Amsterdam"]
-  W --> E["Deterministic scan engine<br/>SPF · DKIM · DMARC · MX · DNSSEC<br/>MTA-STS · TLS-RPT · BIMI · TLS"]
-  W --> K["Scan worker<br/>SMTP/STARTTLS · RDAP"]
+  W --> E["Deterministic scan engine<br/>SPF · DKIM · DMARC · MX · DNSSEC<br/>MTA-STS · TLS-RPT · BIMI · DANE · TLS"]
+  W --> K["Scan worker<br/>SMTP/STARTTLS · RDAP<br/>web state · webhook delivery"]
   W --> D[("PostgreSQL / Supabase<br/>row-level security")]
-  S["In-process scheduler"] --> M["Monitoring & change detection"]
+  S["In-process scheduler"] --> M["Monitoring & change detection<br/>look-alike domains · blocklist reputation"]
   M --> D
   M --> A["Alerts: email · webhooks · weekly digest"]
 ```
