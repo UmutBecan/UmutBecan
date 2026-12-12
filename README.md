@@ -64,17 +64,17 @@ Rule-based scoring: the same DNS answers give the same score; no model guesses a
 ### Live status and activity
 
 - [Korantix](https://korantix.io): 🟢 Operational · HTTP 200 on `/api/health`
-- Public commits in the last 30 days: **45** · languages by code size: Python 64% · JavaScript 36%
+- Public commits in the last 30 days: **60** · languages by code size: Python 67% · JavaScript 33%
 
 ### Current engineering focus (last 7 days)
 
-- `it-leadership-playbooks`: Merge pull request #1 from UmutBecan/chore/ci-hardening-2026-12-11
-- `enterprise-infrastructure-lab`: Merge pull request #1 from UmutBecan/chore/ci-hardening-2026-12-11
-- `security-operations-toolkit`: Merge pull request #1 from UmutBecan/chore/ci-pin-and-readme-2026-12-11
-- `it-leadership-playbooks`: chore(ci): least-privilege token, pinned actions, timeout
-- `enterprise-infrastructure-lab`: chore(ci): least-privilege token, pinned actions, timeout
+- `it-leadership-playbooks`: Merge pull request #3 from UmutBecan/dependabot/github_actions/actions/setup-python-7.1.0
+- `enterprise-infrastructure-lab`: Merge pull request #3 from UmutBecan/dependabot/github_actions/actions/setup-python-7.1.0
+- `it-leadership-playbooks`: Merge pull request #2 from UmutBecan/dependabot/github_actions/actions/checkout-7.0.1
+- `enterprise-infrastructure-lab`: Merge pull request #2 from UmutBecan/dependabot/github_actions/actions/checkout-7.0.1
+- `enterprise-infrastructure-lab`: Merge pull request #5 from UmutBecan/docs/disk-autogrow-and-sync-pitfalls
 
-_Last refreshed: 2026-12-11 04:55 UTC · public data only · [how](scripts/sync-profile.mjs)_
+_Last refreshed: 2026-12-12 02:21 UTC · public data only · [how](scripts/sync-profile.mjs)_
 <!-- END_DYNAMIC_PORTFOLIO -->
 
 ---
