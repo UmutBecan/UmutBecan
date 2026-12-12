@@ -42,7 +42,7 @@ Planning a Microsoft 365 migration or reviewing a domain's email security? [Mess
 
 **Domain and email security monitoring from public data only. No credentials, no tenant access, no installed agent.**
 
-Enter a domain and get a deterministic score, the one finding to fix first, who should fix it and the exact record to publish. Accounts add daily monitoring, change detection and alerts. [Try it with your domain →](https://korantix.io/en?domain=yourcompany.com)
+Enter a domain and get a deterministic score, the one finding to fix first, which team should fix it (DNS, web or mail) and the record to publish where one can be built from the scan. Accounts add daily monitoring, change detection and alerts. [Try it with your domain →](https://korantix.io/en?domain=yourcompany.com)
 
 ```mermaid
 flowchart LR
