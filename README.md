@@ -64,7 +64,7 @@ Rule-based scoring: the same DNS answers give the same score; no model guesses a
 ### Live status and activity
 
 - [Korantix](https://korantix.io): 🟢 Operational · HTTP 200 on `/api/health`
-- Public commits in the last 30 days: **60** · languages by code size: Python 67% · JavaScript 33%
+- Public commits in the last 30 days: **60** · languages by code size: Python 68% · JavaScript 32%
 
 ### Current engineering focus (last 7 days)
 
@@ -74,7 +74,7 @@ Rule-based scoring: the same DNS answers give the same score; no model guesses a
 - `enterprise-infrastructure-lab`: Merge pull request #2 from UmutBecan/dependabot/github_actions/actions/checkout-7.0.1
 - `enterprise-infrastructure-lab`: Merge pull request #5 from UmutBecan/docs/disk-autogrow-and-sync-pitfalls
 
-_Last refreshed: 2026-12-12 02:21 UTC · public data only · [how](scripts/sync-profile.mjs)_
+_Last refreshed: 2026-12-12 12:45 UTC · public data only · [how](scripts/sync-profile.mjs)_
 <!-- END_DYNAMIC_PORTFOLIO -->
 
 ---
