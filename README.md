@@ -10,7 +10,7 @@ I have run enterprise IT for about twenty years, from the support desk and serve
 |---|---|
 | **Run the domain security CLI** | `npx github:UmutBecan/security-operations-toolkit all yourdomain.com` checks SPF, DMARC, MX, TLS and HTTP security headers. Read-only, no install. [Repository →](https://github.com/UmutBecan/security-operations-toolkit) |
 | **Read the Microsoft 365 weekend migration case** | How a group of users moved mail, calendars and files to Microsoft 365 in one weekend window: what was agreed first, the schedule, and what I would check earlier. [Case →](https://github.com/UmutBecan/it-leadership-playbooks/blob/main/case-studies/09-weekend-mail-and-file-migration.md) · [Weekend Migration Kit →](https://github.com/UmutBecan/it-leadership-playbooks/tree/main/kits/microsoft-365-weekend-migration) |
-| **Scan a domain with Korantix** | Score, the first finding to fix and the exact record to publish, from public data only. [korantix.io →](https://korantix.io/en) |
+| **Scan a domain with Korantix** | Score, the first finding to fix and the record to publish where one can be built from the scan, from public data only. [korantix.io →](https://korantix.io/en) |
 
 Planning a Microsoft 365 migration or reviewing a domain's email security? [Message me on LinkedIn](https://www.linkedin.com/in/umutbecan).
 
@@ -23,7 +23,7 @@ Planning a Microsoft 365 migration or reviewing a domain's email security? [Mess
 - **Security and governance:** hardening baselines, vulnerability management, audit readiness, security awareness, vendor management.
 - **Operations and service management:** service desk, endpoint and mobile device management, patching, service levels, multi-country field support.
 - **Budget and delivery:** OPEX and CAPEX models, KPI scorecards, project portfolios.
-- **Building:** Korantix, open tools, and an operating model for AI-assisted IT work with approval gates.
+- **Building:** Korantix, open tools, an operating model for AI-assisted IT work with approval gates, and a fail-closed LLM gateway that keeps sensitive data on your own model.
 
 ---
 
@@ -35,6 +35,7 @@ Planning a Microsoft 365 migration or reviewing a domain's email security? [Mess
 | [it-leadership-playbooks](https://github.com/UmutBecan/it-leadership-playbooks) | IT managers who plan migrations, audits and budgets and do not want to start from a blank page | Open the [Microsoft 365 Weekend Migration Kit](https://github.com/UmutBecan/it-leadership-playbooks/tree/main/kits/microsoft-365-weekend-migration) and compute your batch plan and latest go/no-go time from rehearsal throughput. |
 | [enterprise-infrastructure-lab](https://github.com/UmutBecan/enterprise-infrastructure-lab) | Infrastructure engineers who need designs that show how they are tested and operated | Run a [restore drill](https://github.com/UmutBecan/enterprise-infrastructure-lab#run-a-restore-drill) that measures RTO and RPO against targets and writes a sealed evidence record an auditor can verify. |
 | [agent-operating-model](https://github.com/UmutBecan/agent-operating-model) | Teams using AI coding agents who need approvals, cost limits and a way to block risky commands | Copy the [Claude Code permissions demo](https://github.com/UmutBecan/agent-operating-model/tree/main/examples/claude-code-permissions): policy as code, replayed against 229 bypass attempts on every change (0 false allows, 221 tests in v0.3.1). It also judges MCP tool calls, secret-file reads and the contents of archives and patches. |
+| [llm-gateway-privacy-routing](https://github.com/UmutBecan/llm-gateway-privacy-routing) | Teams that run a self-hosted model next to cloud models and must keep personal or regulated data inside their network | Run `python examples/demo.py` (no API keys): a sensitive request goes to your own model, and when that model is down it is refused, never sent to the cloud. The canary test sends 1128 synthetic sensitive values through 12 failure scenarios; 0 reach a cloud provider. Python, no dependencies. |
 
 ---
 
