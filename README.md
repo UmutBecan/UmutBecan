@@ -64,17 +64,17 @@ Rule-based scoring: the same DNS answers give the same score; no model guesses a
 ### Live status and activity
 
 - [Korantix](https://korantix.io): 🟢 Operational · HTTP 200 on `/api/health`
-- Public commits in the last 30 days: **60** · languages by code size: Python 68% · JavaScript 32%
+- Public commits in the last 30 days: **68** · languages by code size: Python 61% · JavaScript 39%
 
 ### Current engineering focus (last 7 days)
 
-- `it-leadership-playbooks`: Merge pull request #3 from UmutBecan/dependabot/github_actions/actions/setup-python-7.1.0
-- `enterprise-infrastructure-lab`: Merge pull request #3 from UmutBecan/dependabot/github_actions/actions/setup-python-7.1.0
-- `it-leadership-playbooks`: Merge pull request #2 from UmutBecan/dependabot/github_actions/actions/checkout-7.0.1
-- `enterprise-infrastructure-lab`: Merge pull request #2 from UmutBecan/dependabot/github_actions/actions/checkout-7.0.1
-- `enterprise-infrastructure-lab`: Merge pull request #5 from UmutBecan/docs/disk-autogrow-and-sync-pitfalls
+- `llm-gateway-privacy-routing`: docs: add contributing guide, code of conduct, PR and issue templates (#1)
+- `security-operations-toolkit`: docs: add contributing guide, code of conduct, PR and issue templates (#5)
+- `security-operations-toolkit`: docs: add a flow diagram for the init and run workflow (#4)
+- `enterprise-infrastructure-lab`: docs: add an in-plain-words intro and refresh test counts (#6)
+- `agent-operating-model`: docs: add an in-plain-words intro (#8)
 
-_Last refreshed: 2026-12-12 12:45 UTC · public data only · [how](scripts/sync-profile.mjs)_
+_Last refreshed: 2026-12-13 00:27 UTC · public data only · [how](scripts/sync-profile.mjs)_
 <!-- END_DYNAMIC_PORTFOLIO -->
 
 ---
