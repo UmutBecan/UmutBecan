@@ -64,17 +64,17 @@ Rule-based scoring: the same DNS answers give the same score; no model guesses a
 ### Live status and activity
 
 - [Korantix](https://korantix.io): 🟢 Operational · HTTP 200 on `/api/health`
-- Public commits in the last 30 days: **68** · languages by code size: Python 61% · JavaScript 39%
+- Public commits in the last 30 days: **74** · languages by code size: Python 61% · JavaScript 39%
 
 ### Current engineering focus (last 7 days)
 
-- `llm-gateway-privacy-routing`: docs: add contributing guide, code of conduct, PR and issue templates (#1)
-- `security-operations-toolkit`: docs: add contributing guide, code of conduct, PR and issue templates (#5)
-- `security-operations-toolkit`: docs: add a flow diagram for the init and run workflow (#4)
-- `enterprise-infrastructure-lab`: docs: add an in-plain-words intro and refresh test counts (#6)
-- `agent-operating-model`: docs: add an in-plain-words intro (#8)
+- `it-leadership-playbooks`: docs: add a social preview image with its source SVG (AAA text contrast) (#8)
+- `enterprise-infrastructure-lab`: docs: add a social preview image with its source SVG (AAA text contrast) (#8)
+- `security-operations-toolkit`: docs: add a social preview image with its source SVG (AAA text contrast) (#6)
+- `agent-operating-model`: docs: rebuild the social preview from a source SVG (AAA text contrast) (#9)
+- `it-leadership-playbooks`: docs: date the first release as 0.1.0 (#7)
 
-_Last refreshed: 2026-12-13 00:27 UTC · public data only · [how](scripts/sync-profile.mjs)_
+_Last refreshed: 2026-12-13 07:09 UTC · public data only · [how](scripts/sync-profile.mjs)_
 <!-- END_DYNAMIC_PORTFOLIO -->
 
 ---
