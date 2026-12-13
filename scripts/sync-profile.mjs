@@ -60,7 +60,14 @@ async function build() {
     if (list.length === 100) capped = true;
     for (const c of list) {
       const when = Date.parse(c.commit.author?.date ?? c.commit.committer?.date ?? 0);
-      if (when >= since7) recent.push({ when, repo: r.name, subject: c.commit.message.split("\n")[0] });
+      if (when < since7) continue;
+      // A "Merge pull request" commit carries the real title on its first body line.
+      const lines = c.commit.message.split("\n").map((l) => l.trim()).filter(Boolean);
+      const isMerge = /^Merge pull request/i.test(lines[0] ?? "");
+      const subject = isMerge && lines[1] ? lines[1] : lines[0] ?? "";
+      // Dependency bumps and bot merges are not engineering focus.
+      if (/dependabot|^build\(deps|^chore\(deps|^bump /i.test(`${lines[0]} ${subject}`)) continue;
+      recent.push({ when, repo: r.name, subject });
     }
   }
 
