@@ -64,7 +64,7 @@ Rule-based scoring: the same DNS answers give the same score; no model guesses a
 ### Live status and activity
 
 - [Korantix](https://korantix.io): 🟢 Operational · HTTP 200 on `/api/health`
-- Public commits in the last 30 days: **70** · languages by code size: Python 61% · JavaScript 39%
+- Public commits in the last 30 days: **52** · languages by code size: Python 61% · JavaScript 39%
 
 ### Current engineering focus (last 7 days)
 
@@ -74,7 +74,7 @@ Rule-based scoring: the same DNS answers give the same score; no model guesses a
 - `agent-operating-model`: docs: rebuild the social preview from a source SVG (AAA text contrast) (#9)
 - `it-leadership-playbooks`: docs: date the first release as 0.1.0 (#7)
 
-_Last refreshed: 2026-12-16 08:13 UTC · public data only · [how](scripts/sync-profile.mjs)_
+_Last refreshed: 2026-12-17 03:44 UTC · public data only · [how](scripts/sync-profile.mjs)_
 <!-- END_DYNAMIC_PORTFOLIO -->
 
 ---
