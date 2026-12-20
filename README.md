@@ -64,17 +64,17 @@ Rule-based scoring: the same DNS answers give the same score; no model guesses a
 ### Live status and activity
 
 - [Korantix](https://korantix.io): 🟢 Operational · HTTP 200 on `/api/health`
-- Public commits in the last 30 days: **50** · languages by code size: Python 61% · JavaScript 39%
+- Public commits in the last 30 days: **55** · languages by code size: Python 71% · JavaScript 28%
 
 ### Current engineering focus (last 7 days)
 
-- `it-leadership-playbooks`: docs: add a social preview image with its source SVG (AAA text contrast) (#8)
-- `enterprise-infrastructure-lab`: docs: add a social preview image with its source SVG (AAA text contrast) (#8)
-- `security-operations-toolkit`: docs: add a social preview image with its source SVG (AAA text contrast) (#6)
-- `agent-operating-model`: docs: rebuild the social preview from a source SVG (AAA text contrast) (#9)
-- `it-leadership-playbooks`: docs: date the first release as 0.1.0 (#7)
+- `agent-operating-model`: Add tools/doctor.py: a liveness probe for the guard hook (#14)
+- `agent-operating-model`: Check the checker: intervals, corpus ratchet, policy diff, metamorphic check, comment fix (#13)
+- `agent-operating-model`: Hook hardening batch 1: redaction, limits, env prefixes, credentials, git discard, benign corpus (0.5.0) (#12)
+- `agent-operating-model`: Claude Code plugin, sandbox and enterprise guides, installed-vs-not comparison (0.4.0) (#11)
+- `agent-operating-model`: docs: auto mode rules, strict settings example, prior-art refresh (#10)
 
-_Last refreshed: 2026-12-19 16:10 UTC · public data only · [how](scripts/sync-profile.mjs)_
+_Last refreshed: 2026-12-20 02:39 UTC · public data only · [how](scripts/sync-profile.mjs)_
 <!-- END_DYNAMIC_PORTFOLIO -->
 
 ---
