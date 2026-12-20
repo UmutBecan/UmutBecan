@@ -64,17 +64,17 @@ Rule-based scoring: the same DNS answers give the same score; no model guesses a
 ### Live status and activity
 
 - [Korantix](https://korantix.io): 🟢 Operational · HTTP 200 on `/api/health`
-- Public commits in the last 30 days: **55** · languages by code size: Python 71% · JavaScript 28%
+- Public commits in the last 30 days: **56** · languages by code size: Python 74% · JavaScript 26%
 
 ### Current engineering focus (last 7 days)
 
+- `agent-operating-model`: Strict policy loader, lint tool and exit-code fixes (0.6.0) (#15)
 - `agent-operating-model`: Add tools/doctor.py: a liveness probe for the guard hook (#14)
 - `agent-operating-model`: Check the checker: intervals, corpus ratchet, policy diff, metamorphic check, comment fix (#13)
 - `agent-operating-model`: Hook hardening batch 1: redaction, limits, env prefixes, credentials, git discard, benign corpus (0.5.0) (#12)
 - `agent-operating-model`: Claude Code plugin, sandbox and enterprise guides, installed-vs-not comparison (0.4.0) (#11)
-- `agent-operating-model`: docs: auto mode rules, strict settings example, prior-art refresh (#10)
 
-_Last refreshed: 2026-12-20 02:39 UTC · public data only · [how](scripts/sync-profile.mjs)_
+_Last refreshed: 2026-12-20 11:19 UTC · public data only · [how](scripts/sync-profile.mjs)_
 <!-- END_DYNAMIC_PORTFOLIO -->
 
 ---
