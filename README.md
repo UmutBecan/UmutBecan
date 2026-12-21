@@ -64,17 +64,17 @@ Rule-based scoring: the same DNS answers give the same score; no model guesses a
 ### Live status and activity
 
 - [Korantix](https://korantix.io): 🟢 Operational · HTTP 200 on `/api/health`
-- Public commits in the last 30 days: **62** · languages by code size: Python 76% · JavaScript 24%
+- Public commits in the last 30 days: **65** · languages by code size: Python 79% · JavaScript 21%
 
 ### Current engineering focus (last 7 days)
 
+- `agent-operating-model`: Release 0.14.0: held-out exam and policy 1.9.0 (#25)
+- `agent-operating-model`: Held-out exam: blind cases, counts-only output, ledger of looks (#23)
+- `agent-operating-model`: Adapters for other agent shells (0.13.0) (#22)
 - `agent-operating-model`: Observe mode and shadow policy (0.12.0) (#21)
 - `agent-operating-model`: Block fetches of cloud instance metadata endpoints (policy 1.8.0, 0.11.0) (#20)
-- `agent-operating-model`: Add git hardening (policy 1.7.0, 0.10.0) (#19)
-- `agent-operating-model`: Startup-file and autorun protection (policy 1.6.0, 0.9.0) (#18)
-- `agent-operating-model`: Block the call when the hook itself fails: onFailure "block" (0.8.0) (#17)
 
-_Last refreshed: 2026-12-20 20:52 UTC · public data only · [how](scripts/sync-profile.mjs)_
+_Last refreshed: 2026-12-21 13:42 UTC · public data only · [how](scripts/sync-profile.mjs)_
 <!-- END_DYNAMIC_PORTFOLIO -->
 
 ---
