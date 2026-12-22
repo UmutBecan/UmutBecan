@@ -2,7 +2,7 @@
 
 **Enterprise infrastructure · migrations and recovery · security and audits · Founder of [Korantix](https://korantix.io)**
 
-I have run enterprise IT for about twenty years, from the support desk and server rooms to private cloud operations, disaster recovery tests, IT audits, mail and file migrations and the IT side of company separations. I turn what works into open tools and playbooks, and I founded Korantix for email and domain security. MSc in Computer Engineering.
+I have worked in IT since 2004, full time since 2010: from the support desk and server rooms to private cloud operations, disaster recovery tests, IT audits, mail and file migrations and the IT side of separating a divested business. I turn what works into open tools and playbooks, and I founded Korantix for email and domain security. MSc in Computer Engineering.
 
 ### Start here
 
@@ -19,8 +19,8 @@ Planning a Microsoft 365 migration or reviewing a domain's email security? [Mess
 ## What I work on
 
 - **Infrastructure and resilience:** virtualization, private cloud, backup and recovery, network design, planned recovery testing.
-- **Migrations and separations:** mail and file moves to Microsoft 365, and the IT side of selling or separating part of a company.
-- **Security and governance:** hardening baselines, vulnerability management, audit readiness, security awareness, vendor management.
+- **Migrations and separations:** mail and file moves to Microsoft 365, and the IT side of separating a divested business.
+- **Security and governance:** vulnerability management, hardening follow-up, audit readiness, security awareness, vendor management.
 - **Operations and service management:** service desk, endpoint and mobile device management, patching, service levels, multi-country field support.
 - **Budget and delivery:** OPEX and CAPEX models, KPI scorecards, project portfolios.
 - **Building:** Korantix and the open tools below.
@@ -31,11 +31,11 @@ Planning a Microsoft 365 migration or reviewing a domain's email security? [Mess
 
 | Repository | Who it helps | Try it in a minute |
 |---|---|---|
-| [security-operations-toolkit](https://github.com/UmutBecan/security-operations-toolkit) | IT and DevOps teams that want a scriptable answer to "is anything obviously wrong with this domain?" | For a new customer or project, run `npx github:UmutBecan/security-operations-toolkit init`, then the same command with `run`: it checks every domain, saves an HTML report and shows what was fixed, what is new and what is still open since last time. Also outputs SARIF for GitHub code scanning (`--file domains.txt --format sarif`). Covers SPF, DMARC (RFC 9989), MTA-STS, TLS-RPT, DKIM by selector, TLS and HTTP headers. |
+| [security-operations-toolkit](https://github.com/UmutBecan/security-operations-toolkit) | IT and DevOps teams that want a scriptable answer to "is anything obviously wrong with this domain?" | For a new customer or project, run `npx github:UmutBecan/security-operations-toolkit init`, put the domains in `domains.txt`, then run the same command with `run`: it checks every domain, saves an HTML report and shows what was fixed, what is new and what is still open since last time. Also outputs SARIF for GitHub code scanning (`--file domains.txt --format sarif`). Covers MX, SPF, DMARC (RFC 9989), MTA-STS, TLS-RPT, DKIM by selector, TLS, HTTP headers, name servers, CAA and security.txt. |
 | [it-leadership-playbooks](https://github.com/UmutBecan/it-leadership-playbooks) | IT managers who plan migrations, audits and budgets and do not want to start from a blank page | Open the [Microsoft 365 Weekend Migration Kit](https://github.com/UmutBecan/it-leadership-playbooks/tree/main/kits/microsoft-365-weekend-migration) and compute your batch plan and latest go/no-go time from rehearsal throughput. |
-| [enterprise-infrastructure-lab](https://github.com/UmutBecan/enterprise-infrastructure-lab) | Infrastructure engineers who need designs that show how they are tested and operated | Run a [restore drill](https://github.com/UmutBecan/enterprise-infrastructure-lab#run-a-restore-drill) that measures RTO and RPO against targets and writes a sealed evidence record an auditor can verify. |
-| [agent-operating-model](https://github.com/UmutBecan/agent-operating-model) | Teams using AI coding agents who need approvals, cost limits and a way to block risky commands | Copy the [Claude Code permissions demo](https://github.com/UmutBecan/agent-operating-model/tree/main/examples/claude-code-permissions): policy as code, replayed on every change against a corpus of bypass attempts and everyday commands; one false allow fails the build. It also installs as a Claude Code plugin. It also judges MCP tool calls, secret-file reads and the contents of archives and patches. |
-| [llm-gateway-privacy-routing](https://github.com/UmutBecan/llm-gateway-privacy-routing) | Teams that run a self-hosted model next to cloud models and must keep personal or regulated data inside their network | Run `python examples/demo.py` (no API keys): a sensitive request goes to your own model, and when that model is down it is refused, never sent to the cloud. The canary test sends 1128 synthetic sensitive values through 12 failure scenarios; 0 reach a cloud provider. Python, no dependencies. |
+| [enterprise-infrastructure-lab](https://github.com/UmutBecan/enterprise-infrastructure-lab) | Infrastructure engineers who need designs that show how they are tested and operated | Run a [restore drill](https://github.com/UmutBecan/enterprise-infrastructure-lab#run-a-restore-drill) on sample data: it measures restore time against a target, checks a simulated backup age against the RPO target and writes a sealed evidence record that can be checked for later changes. |
+| [agent-operating-model](https://github.com/UmutBecan/agent-operating-model) | Teams using AI coding agents who need approvals, cost modes and a way to block risky commands | Clone the repository and try the [Claude Code permissions demo](https://github.com/UmutBecan/agent-operating-model/tree/main/examples/claude-code-permissions): policy as code, replayed on every change against a corpus of bypass attempts and everyday commands; one false allow fails the build. It also installs as a Claude Code plugin. It also judges MCP tool calls, secret-file reads and the file paths inside archives and patches. It is one layer, not a sandbox. |
+| [llm-gateway-privacy-routing](https://github.com/UmutBecan/llm-gateway-privacy-routing) | Teams that run a self-hosted model next to cloud models and must keep personal or regulated data inside their network | Run `python examples/demo.py` (no API keys): a sensitive request goes to your own model, and when that model is down it is refused, never sent to the cloud. The canary test sends 1128 synthetic sensitive requests through 12 scenarios, 9 of them with a failure; 0 reach a cloud provider. Python, no dependencies. |
 
 ---
 
@@ -43,12 +43,12 @@ Planning a Microsoft 365 migration or reviewing a domain's email security? [Mess
 
 **Domain and email security monitoring from public data only. No credentials, no tenant access, no installed agent.**
 
-Enter a domain and get a deterministic score, the one finding to fix first, which team should fix it (DNS, web or mail) and the record to publish where one can be built from the scan. Paid plans add daily monitoring, change detection and alerts; new workspaces start with a 14-day Pro trial. [Try it with your domain →](https://korantix.io/?domain=yourcompany.com)
+Enter a domain and get a deterministic score, the one finding to fix first, which team should fix it (DNS, web or mail) and the record to publish where one can be built from the scan. Paid plans add daily monitoring, change detection and alerts; new workspaces start with a 14-day Pro trial. [Try it with your domain →](https://korantix.io)
 
 ```mermaid
 flowchart LR
   U[Browser] --> W["Next.js App Router<br/>TypeScript · EN/TR<br/>Fly.io, Amsterdam"]
-  W --> E["Deterministic scan engine<br/>SPF · DKIM · DMARC · MX · DNSSEC<br/>MTA-STS · TLS-RPT · BIMI · DANE · TLS"]
+  W --> E["Deterministic scan engine<br/>SPF · DKIM · DMARC · MX · DNSSEC<br/>MTA-STS · TLS-RPT · BIMI · HTTPS TLSA · TLS"]
   W --> K["Scan worker<br/>SMTP/STARTTLS · RDAP<br/>web state · webhook delivery"]
   W --> D[("PostgreSQL / Supabase<br/>row-level security")]
   S["In-process scheduler"] --> M["Monitoring & change detection<br/>blocklist reputation"]
@@ -56,7 +56,7 @@ flowchart LR
   M --> A["Alerts: email · webhooks · weekly digest"]
 ```
 
-Rule-based scoring: the same DNS answers give the same score; no model guesses a security verdict. DKIM is never reported missing without a known or discovered selector.
+Rule-based scoring: the same observed data and scoring version give the same score; no model guesses a security verdict. DKIM is never reported missing without a known or discovered selector.
 
 ---
 
