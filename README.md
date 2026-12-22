@@ -9,8 +9,8 @@ I have run enterprise IT for about twenty years, from the support desk and serve
 | | |
 |---|---|
 | **Run the domain security CLI** | `npx github:UmutBecan/security-operations-toolkit all yourdomain.com` checks SPF, DMARC, MX, TLS and HTTP security headers. Read-only, no install. [Repository →](https://github.com/UmutBecan/security-operations-toolkit) |
-| **Read the Microsoft 365 weekend migration case** | How a group of users moved mail, calendars and files to Microsoft 365 in one weekend window: what was agreed first, the schedule, and what I would check earlier. [Case →](https://github.com/UmutBecan/it-leadership-playbooks/blob/main/case-studies/09-weekend-mail-and-file-migration.md) · [Weekend Migration Kit →](https://github.com/UmutBecan/it-leadership-playbooks/tree/main/kits/microsoft-365-weekend-migration) |
-| **Scan a domain with Korantix** | Score, the first finding to fix and the record to publish where one can be built from the scan, from public data only. [korantix.io →](https://korantix.io/en) |
+| **Read the Microsoft 365 weekend migration case** | How a group of users moved mail and calendars to Microsoft 365 over one weekend, with personal files copied to the company file server the week after: what was agreed first, the schedule, and what I would check earlier. [Case →](https://github.com/UmutBecan/it-leadership-playbooks/blob/main/case-studies/09-weekend-mail-and-file-migration.md) · [Weekend Migration Kit →](https://github.com/UmutBecan/it-leadership-playbooks/tree/main/kits/microsoft-365-weekend-migration) |
+| **Scan a domain with Korantix** | Score, the first finding to fix and the record to publish where one can be built from the scan, from public data only. [korantix.io →](https://korantix.io) |
 
 Planning a Microsoft 365 migration or reviewing a domain's email security? [Message me on LinkedIn](https://www.linkedin.com/in/umutbecan).
 
@@ -23,7 +23,7 @@ Planning a Microsoft 365 migration or reviewing a domain's email security? [Mess
 - **Security and governance:** hardening baselines, vulnerability management, audit readiness, security awareness, vendor management.
 - **Operations and service management:** service desk, endpoint and mobile device management, patching, service levels, multi-country field support.
 - **Budget and delivery:** OPEX and CAPEX models, KPI scorecards, project portfolios.
-- **Building:** Korantix, open tools, an operating model for AI-assisted IT work with approval gates, and a fail-closed LLM gateway that keeps sensitive data on your own model.
+- **Building:** Korantix and the open tools below.
 
 ---
 
@@ -31,10 +31,10 @@ Planning a Microsoft 365 migration or reviewing a domain's email security? [Mess
 
 | Repository | Who it helps | Try it in a minute |
 |---|---|---|
-| [security-operations-toolkit](https://github.com/UmutBecan/security-operations-toolkit) | IT and DevOps teams that want a scriptable answer to "is anything obviously wrong with this domain?" | For a new customer or project, run `secops init` then `secops run`: it checks every domain, saves an HTML report and shows what was fixed, what is new and what is still open since last time. Also outputs SARIF for GitHub code scanning (`--file domains.txt --format sarif`). Covers SPF, DMARC (RFC 9989), MTA-STS, TLS-RPT, DKIM by selector, TLS and HTTP headers. |
+| [security-operations-toolkit](https://github.com/UmutBecan/security-operations-toolkit) | IT and DevOps teams that want a scriptable answer to "is anything obviously wrong with this domain?" | For a new customer or project, run `npx github:UmutBecan/security-operations-toolkit init`, then the same command with `run`: it checks every domain, saves an HTML report and shows what was fixed, what is new and what is still open since last time. Also outputs SARIF for GitHub code scanning (`--file domains.txt --format sarif`). Covers SPF, DMARC (RFC 9989), MTA-STS, TLS-RPT, DKIM by selector, TLS and HTTP headers. |
 | [it-leadership-playbooks](https://github.com/UmutBecan/it-leadership-playbooks) | IT managers who plan migrations, audits and budgets and do not want to start from a blank page | Open the [Microsoft 365 Weekend Migration Kit](https://github.com/UmutBecan/it-leadership-playbooks/tree/main/kits/microsoft-365-weekend-migration) and compute your batch plan and latest go/no-go time from rehearsal throughput. |
 | [enterprise-infrastructure-lab](https://github.com/UmutBecan/enterprise-infrastructure-lab) | Infrastructure engineers who need designs that show how they are tested and operated | Run a [restore drill](https://github.com/UmutBecan/enterprise-infrastructure-lab#run-a-restore-drill) that measures RTO and RPO against targets and writes a sealed evidence record an auditor can verify. |
-| [agent-operating-model](https://github.com/UmutBecan/agent-operating-model) | Teams using AI coding agents who need approvals, cost limits and a way to block risky commands | Copy the [Claude Code permissions demo](https://github.com/UmutBecan/agent-operating-model/tree/main/examples/claude-code-permissions): policy as code, replayed against 229 bypass attempts on every change (0 false allows, 221 tests in v0.3.1). It also judges MCP tool calls, secret-file reads and the contents of archives and patches. |
+| [agent-operating-model](https://github.com/UmutBecan/agent-operating-model) | Teams using AI coding agents who need approvals, cost limits and a way to block risky commands | Copy the [Claude Code permissions demo](https://github.com/UmutBecan/agent-operating-model/tree/main/examples/claude-code-permissions): policy as code, replayed on every change against a corpus of bypass attempts and everyday commands; one false allow fails the build. It also installs as a Claude Code plugin. It also judges MCP tool calls, secret-file reads and the contents of archives and patches. |
 | [llm-gateway-privacy-routing](https://github.com/UmutBecan/llm-gateway-privacy-routing) | Teams that run a self-hosted model next to cloud models and must keep personal or regulated data inside their network | Run `python examples/demo.py` (no API keys): a sensitive request goes to your own model, and when that model is down it is refused, never sent to the cloud. The canary test sends 1128 synthetic sensitive values through 12 failure scenarios; 0 reach a cloud provider. Python, no dependencies. |
 
 ---
@@ -43,7 +43,7 @@ Planning a Microsoft 365 migration or reviewing a domain's email security? [Mess
 
 **Domain and email security monitoring from public data only. No credentials, no tenant access, no installed agent.**
 
-Enter a domain and get a deterministic score, the one finding to fix first, which team should fix it (DNS, web or mail) and the record to publish where one can be built from the scan. Accounts add daily monitoring, change detection and alerts. [Try it with your domain →](https://korantix.io/en?domain=yourcompany.com)
+Enter a domain and get a deterministic score, the one finding to fix first, which team should fix it (DNS, web or mail) and the record to publish where one can be built from the scan. Paid plans add daily monitoring, change detection and alerts; new workspaces start with a 14-day Pro trial. [Try it with your domain →](https://korantix.io/?domain=yourcompany.com)
 
 ```mermaid
 flowchart LR
@@ -51,7 +51,7 @@ flowchart LR
   W --> E["Deterministic scan engine<br/>SPF · DKIM · DMARC · MX · DNSSEC<br/>MTA-STS · TLS-RPT · BIMI · DANE · TLS"]
   W --> K["Scan worker<br/>SMTP/STARTTLS · RDAP<br/>web state · webhook delivery"]
   W --> D[("PostgreSQL / Supabase<br/>row-level security")]
-  S["In-process scheduler"] --> M["Monitoring & change detection<br/>look-alike domains · blocklist reputation"]
+  S["In-process scheduler"] --> M["Monitoring & change detection<br/>blocklist reputation"]
   M --> D
   M --> A["Alerts: email · webhooks · weekly digest"]
 ```
@@ -99,4 +99,4 @@ MSc in Computer Engineering. Coursework on machine learning (KNIME), big data (H
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/umutbecan) · [korantix.io](https://korantix.io) · destek@korantix.io
+[LinkedIn](https://www.linkedin.com/in/umutbecan) · [korantix.io](https://korantix.io) · support@korantix.io
