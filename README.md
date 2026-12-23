@@ -1,16 +1,16 @@
 # Umut Becan
 
-**Enterprise infrastructure · migrations and recovery · security and audits · Founder of [Korantix](https://korantix.io)**
+**IT infrastructure and operations · Microsoft 365 migrations · recovery, security and audits · Founder of [Korantix](https://korantix.io)**
 
-I have worked in IT since 2004, full time since 2010: from the support desk and server rooms to private cloud operations, disaster recovery tests, IT audits, mail and file migrations and the IT side of separating a divested business. I turn what works into open tools and playbooks, and I founded Korantix for email and domain security. MSc in Computer Engineering.
+I have worked in IT since 2004, full time since 2010. I started at the support desk and in server rooms, then moved to private cloud operations, disaster recovery tests, IT audits, migrations and the IT side of separating a divested business. I publish the methods as open tools and playbooks, and I build Korantix, an email and domain security service. MSc in Computer Engineering.
 
 ### Start here
 
 | | |
 |---|---|
-| **Run the domain security CLI** | `npx github:UmutBecan/security-operations-toolkit all yourdomain.com` checks SPF, DMARC, MX, TLS and HTTP security headers. Read-only, no install. [Repository →](https://github.com/UmutBecan/security-operations-toolkit) |
-| **Read the Microsoft 365 weekend migration case** | How a group of users moved mail and calendars to Microsoft 365 over one weekend, with personal files copied to the company file server the week after: what was agreed first, the schedule, and what I would check earlier. [Case →](https://github.com/UmutBecan/it-leadership-playbooks/blob/main/case-studies/09-weekend-mail-and-file-migration.md) · [Weekend Migration Kit →](https://github.com/UmutBecan/it-leadership-playbooks/tree/main/kits/microsoft-365-weekend-migration) |
-| **Scan a domain with Korantix** | Score, the first finding to fix and the record to publish where one can be built from the scan, from public data only. [korantix.io →](https://korantix.io) |
+| **Check a domain from the command line** | `npx github:UmutBecan/security-operations-toolkit yourdomain.com` checks email protection, TLS, web headers and DNS. Read-only, no install. [Repository →](https://github.com/UmutBecan/security-operations-toolkit) |
+| **See a Microsoft 365 weekend migration** | Mail and calendars moved in one weekend, personal files the week after: what was agreed first, the schedule, and what I would check earlier. [Case study →](https://github.com/UmutBecan/it-leadership-playbooks/blob/main/case-studies/09-weekend-mail-and-file-migration.md) · [Migration kit →](https://github.com/UmutBecan/it-leadership-playbooks/tree/main/kits/microsoft-365-weekend-migration) |
+| **Scan a domain with Korantix** | Free, no sign-up: a score, what to fix first and, where possible, the DNS record to publish. Public data only. [korantix.io →](https://korantix.io) |
 
 Planning a Microsoft 365 migration or reviewing a domain's email security? [Message me on LinkedIn](https://www.linkedin.com/in/umutbecan).
 
@@ -18,32 +18,36 @@ Planning a Microsoft 365 migration or reviewing a domain's email security? [Mess
 
 ## What I work on
 
-- **Infrastructure and resilience:** virtualization, private cloud, backup and recovery, network design, planned recovery testing.
-- **Migrations and separations:** mail and file moves to Microsoft 365, and the IT side of separating a divested business.
-- **Security and governance:** vulnerability management, hardening follow-up, audit readiness, security awareness, vendor management.
-- **Operations and service management:** service desk, endpoint and mobile device management, patching, service levels, multi-country field support.
-- **Budget and delivery:** OPEX and CAPEX models, KPI scorecards, project portfolios.
-- **Building:** Korantix and the open tools below.
+- **Infrastructure and recovery:** virtualization, private cloud, backup, network design, planned recovery tests.
+- **Migrations and separations:** mail and file moves to Microsoft 365, the IT side of separating a divested business.
+- **Security, audits and service management:** vulnerability follow-up, audit readiness, service desk, endpoints, IT budgets and KPIs.
 
 ---
 
 ## Open tools
 
-| Repository | Who it helps | Try it in a minute |
-|---|---|---|
-| [security-operations-toolkit](https://github.com/UmutBecan/security-operations-toolkit) | IT and DevOps teams that want a scriptable answer to "is anything obviously wrong with this domain?" | For a new customer or project, run `npx github:UmutBecan/security-operations-toolkit init`, put the domains in `domains.txt`, then run the same command with `run`: it checks every domain, saves an HTML report and shows what was fixed, what is new and what is still open since last time. Also outputs SARIF for GitHub code scanning (`--file domains.txt --format sarif`). Covers MX, SPF, DMARC (RFC 9989), MTA-STS, TLS-RPT, DKIM by selector, TLS, HTTP headers, name servers, CAA and security.txt. |
-| [it-leadership-playbooks](https://github.com/UmutBecan/it-leadership-playbooks) | IT managers who plan migrations, audits and budgets and do not want to start from a blank page | Open the [Microsoft 365 Weekend Migration Kit](https://github.com/UmutBecan/it-leadership-playbooks/tree/main/kits/microsoft-365-weekend-migration) and compute your batch plan and latest go/no-go time from rehearsal throughput. |
-| [enterprise-infrastructure-lab](https://github.com/UmutBecan/enterprise-infrastructure-lab) | Infrastructure engineers who need designs that show how they are tested and operated | Run a [restore drill](https://github.com/UmutBecan/enterprise-infrastructure-lab#run-a-restore-drill) on sample data: it measures restore time against a target, checks a simulated backup age against the RPO target and writes a sealed evidence record that can be checked for later changes. |
-| [agent-operating-model](https://github.com/UmutBecan/agent-operating-model) | Teams using AI coding agents who need approvals, cost modes and a way to block risky commands | Clone the repository and try the [Claude Code permissions demo](https://github.com/UmutBecan/agent-operating-model/tree/main/examples/claude-code-permissions): policy as code, replayed on every change against a corpus of bypass attempts and everyday commands; one false allow fails the build. It also installs as a Claude Code plugin. It also judges MCP tool calls, secret-file reads and the file paths inside archives and patches. It is one layer, not a sandbox. |
-| [llm-gateway-privacy-routing](https://github.com/UmutBecan/llm-gateway-privacy-routing) | Teams that run a self-hosted model next to cloud models and must keep personal or regulated data inside their network | Run `python examples/demo.py` (no API keys): a sensitive request goes to your own model, and when that model is down it is refused, never sent to the cloud. The canary test sends 1128 synthetic sensitive requests through 12 scenarios, 9 of them with a failure; 0 reach a cloud provider. Python, no dependencies. |
+**[security-operations-toolkit](https://github.com/UmutBecan/security-operations-toolkit)** · for IT and DevOps teams checking domains they look after<br>
+Checks SPF, DMARC, MTA-STS, TLS-RPT, DKIM by selector, TLS, HTTP headers, name servers, CAA and security.txt. For many domains, `init` and `run` save a report and show what was fixed, what is new and what is still open. SARIF output for GitHub code scanning.
+
+**[it-leadership-playbooks](https://github.com/UmutBecan/it-leadership-playbooks)** · for IT managers planning migrations, audits and budgets<br>
+Open the [Microsoft 365 Weekend Migration Kit](https://github.com/UmutBecan/it-leadership-playbooks/tree/main/kits/microsoft-365-weekend-migration) and calculate your batch plan and latest go/no-go time from your own rehearsal speed.
+
+**[enterprise-infrastructure-lab](https://github.com/UmutBecan/enterprise-infrastructure-lab)** · for infrastructure engineers who want designs they can test<br>
+Run a [restore drill](https://github.com/UmutBecan/enterprise-infrastructure-lab#run-a-restore-drill) on sample data. It compares the restored files with the originals and says PASS or FAIL. It can also measure the restore time against a target.
+
+**[agent-operating-model](https://github.com/UmutBecan/agent-operating-model)** · for teams using AI coding agents<br>
+Clone it and try the [Claude Code permissions demo](https://github.com/UmutBecan/agent-operating-model/tree/main/examples/claude-code-permissions): each command is allowed, sent to you for approval, or blocked. Also installs as a Claude Code plugin. It is one layer, not a sandbox.
+
+**[llm-gateway-privacy-routing](https://github.com/UmutBecan/llm-gateway-privacy-routing)** · for teams that must keep personal or regulated data in their own network<br>
+Clone it and run `python examples/demo.py` (no API keys). When your own model is down, a sensitive request is refused, not sent to the cloud. In the test, 1128 synthetic sensitive requests go through 12 scenarios and 0 reach a cloud provider.
 
 ---
 
 ## Korantix
 
-**Domain and email security monitoring from public data only. No credentials, no tenant access, no installed agent.**
+**Domain and email security checks and monitoring for small businesses and MSPs. Public data only: no credentials, no tenant access, no installed agent.**
 
-Enter a domain and get a deterministic score, the one finding to fix first, which team should fix it (DNS, web or mail) and the record to publish where one can be built from the scan. Paid plans add daily monitoring, change detection and alerts; new workspaces start with a 14-day Pro trial. [Try it with your domain →](https://korantix.io)
+Enter a domain to get a score and the first thing to fix. Korantix says which team should fix it (DNS, web or mail) and, where possible, gives the record to publish. Paid plans add daily monitoring and alerts. New workspaces start with a 14-day Pro trial, no card needed. [Scan your domain →](https://korantix.io)
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/korantix-topology-narrow-dark.svg">
@@ -60,15 +64,7 @@ Rule-based scoring: the same observed data and scoring version give the same sco
 ### Live status and activity
 
 - [Korantix](https://korantix.io): 🟢 Operational · HTTP 200 on `/api/health`
-- Public commits in the last 30 days: **79** · languages by code size: Python 79% · JavaScript 20%
-
-### Current engineering focus (last 7 days)
-
-- `enterprise-infrastructure-lab`: Clearer README and redrawn diagrams (#10)
-- `agent-operating-model`: Docs: license scope, quick start first, tier diagram (#30)
-- `llm-gateway-privacy-routing`: Redrawn routing figure and clearer README (#3)
-- `security-operations-toolkit`: Release 1.3.1: commands that work without an install, new flow diagram (#9)
-- `it-leadership-playbooks`: Incident templates and a weekend migration diagram (#10)
+- Public commits in the last 30 days: **79**
 
 _Last refreshed: 2026-12-23 12:49 UTC · public data only · [how](scripts/sync-profile.mjs)_
 <!-- END_DYNAMIC_PORTFOLIO -->
@@ -77,10 +73,9 @@ _Last refreshed: 2026-12-23 12:49 UTC · public data only · [how](scripts/sync-
 
 ## How I work
 
-- Architecture should be operable, not only designed.
-- Security should be measurable and deterministic.
-- Evidence comes before claims.
-- Automation should remove friction, not add moving parts.
+- I write down what "done" means before a change starts.
+- I count a backup only after a restore has been tested.
+- I show the evidence with the claim.
 - Everything published here is written fresh and generalized.
 
 ## Academic
@@ -89,4 +84,4 @@ MSc in Computer Engineering. Coursework on machine learning (KNIME), big data (H
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/umutbecan) · [korantix.io](https://korantix.io) · support@korantix.io
+[LinkedIn](https://www.linkedin.com/in/umutbecan) (work and consulting) · [korantix.io](https://korantix.io) · Korantix support: support@korantix.io
