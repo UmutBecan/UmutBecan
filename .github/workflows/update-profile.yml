@@ -33,8 +33,6 @@ jobs:
           node-version: 24
       - name: Refresh dynamic portfolio
         run: node scripts/sync-profile.mjs
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit when the visible content changed
         run: |
           if git diff --quiet -- README.md; then
