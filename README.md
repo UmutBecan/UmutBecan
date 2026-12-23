@@ -1,6 +1,6 @@
 # Umut Becan
 
-**IT Manager, infrastructure and operations · Microsoft 365 migrations · recovery, security and audits · Founder of [Korantix](https://korantix.io)**
+**IT Manager, infrastructure and operations · recovery, security and audits · Founder of [Korantix](https://korantix.io)**
 
 I have worked in IT since 2004, full time since 2010, with more than four years in IT management. I started at the support desk and in server rooms, then moved to private cloud operations, disaster recovery tests, IT audits, migrations and the IT side of separating a divested business. I publish the methods as open tools and playbooks, and I build Korantix, an email and domain security service. MSc in Computer Engineering.
 
