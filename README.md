@@ -60,17 +60,17 @@ Rule-based scoring: the same observed data and scoring version give the same sco
 ### Live status and activity
 
 - [Korantix](https://korantix.io): 🟢 Operational · HTTP 200 on `/api/health`
-- Public commits in the last 30 days: **74** · languages by code size: Python 80% · JavaScript 20%
+- Public commits in the last 30 days: **79** · languages by code size: Python 79% · JavaScript 20%
 
 ### Current engineering focus (last 7 days)
 
-- `llm-gateway-privacy-routing`: docs: state the canary test counts as requests, not values (#2)
-- `agent-operating-model`: Docs: call the corpus cases, not evasion attempts; drop stale counts (#28)
-- `enterprise-infrastructure-lab`: Remove compiled Python files; correct license scope and FAQ (#9)
-- `it-leadership-playbooks`: Remove compiled Python files; correct license scope and FAQ (#9)
-- `agent-operating-model`: Judge scheduling and messaging tools, add the outcome log and loop brake (0.16.0) (#29)
+- `enterprise-infrastructure-lab`: Clearer README and redrawn diagrams (#10)
+- `agent-operating-model`: Docs: license scope, quick start first, tier diagram (#30)
+- `llm-gateway-privacy-routing`: Redrawn routing figure and clearer README (#3)
+- `security-operations-toolkit`: Release 1.3.1: commands that work without an install, new flow diagram (#9)
+- `it-leadership-playbooks`: Incident templates and a weekend migration diagram (#10)
 
-_Last refreshed: 2026-12-23 03:52 UTC · public data only · [how](scripts/sync-profile.mjs)_
+_Last refreshed: 2026-12-23 12:49 UTC · public data only · [how](scripts/sync-profile.mjs)_
 <!-- END_DYNAMIC_PORTFOLIO -->
 
 ---
