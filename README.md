@@ -45,16 +45,12 @@ Planning a Microsoft 365 migration or reviewing a domain's email security? [Mess
 
 Enter a domain and get a deterministic score, the one finding to fix first, which team should fix it (DNS, web or mail) and the record to publish where one can be built from the scan. Paid plans add daily monitoring, change detection and alerts; new workspaces start with a 14-day Pro trial. [Try it with your domain →](https://korantix.io)
 
-```mermaid
-flowchart LR
-  U[Browser] --> W["Next.js App Router<br/>TypeScript · EN/TR<br/>Fly.io, Amsterdam"]
-  W --> E["Deterministic scan engine<br/>SPF · DKIM · DMARC · MX · DNSSEC<br/>MTA-STS · TLS-RPT · BIMI · HTTPS TLSA · TLS"]
-  W --> K["Scan worker<br/>SMTP/STARTTLS · RDAP<br/>web state · webhook delivery"]
-  W --> D[("PostgreSQL / Supabase<br/>row-level security")]
-  S["In-process scheduler"] --> M["Monitoring & change detection<br/>blocklist reputation"]
-  M --> D
-  M --> A["Alerts: email · webhooks · weekly digest"]
-```
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/korantix-topology-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="docs/korantix-topology-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/korantix-topology-dark.svg">
+  <img alt="Korantix container view. A browser and API clients call one web app on Fly.io in Amsterdam. Its scan engine, scheduler and monitoring are modules of that app. A separate scan worker tests mail and web servers and delivers webhooks, and has no database access. Supabase holds the data and the sign-in; e-mail, billing and counters are managed services." src="docs/korantix-topology-light.svg">
+</picture>
 
 Rule-based scoring: the same observed data and scoring version give the same score; no model guesses a security verdict. DKIM is never reported missing without a known or discovered selector.
 
