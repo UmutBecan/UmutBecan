@@ -53,7 +53,7 @@ Enter a domain to get a score and the first thing to fix. Korantix says which te
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/korantix-topology-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="docs/korantix-topology-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="docs/korantix-topology-dark.svg">
-  <img alt="Korantix container view. A browser and API clients call one web app on Fly.io in Amsterdam. Its scan engine, scheduler and monitoring are modules of that app. A separate scan worker tests mail and web servers and delivers webhooks, and has no database access. Supabase holds the data and the sign-in; e-mail, billing and counters are managed services." src="docs/korantix-topology-light.svg">
+  <img alt="Korantix container view in layers. A browser and an API or AI client call one web app on Fly.io in Amsterdam; its scan engine, scheduler and monitoring are modules of that app. A separate scan worker tests mail and web servers and delivers webhooks, and has no database access. Supabase holds the data, the job queue and the sign-in. E-mail, billing and public records are outside services. A last layer lists the security controls by STRIDE threat." src="docs/korantix-topology-light.svg">
 </picture>
 
 Rule-based scoring: the same observed data and scoring version give the same score; no model guesses a security verdict. DKIM is never reported missing without a known or discovered selector.
