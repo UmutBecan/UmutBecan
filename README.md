@@ -64,9 +64,9 @@ Rule-based scoring: the same observed data and scoring version give the same sco
 ### Live status and activity
 
 - [Korantix](https://korantix.io): 🟢 Operational · HTTP 200 on `/api/health`
-- Public commits in the last 30 days: **65**
+- Public commits in the last 30 days: **74**
 
-_Last refreshed: 2026-12-21 13:42 UTC · public data only · [how](scripts/sync-profile.mjs)_
+_Last refreshed: 2026-12-23 03:52 UTC · public data only · [how](scripts/sync-profile.mjs)_
 <!-- END_DYNAMIC_PORTFOLIO -->
 
 ---
