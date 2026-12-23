@@ -60,17 +60,17 @@ Rule-based scoring: the same observed data and scoring version give the same sco
 ### Live status and activity
 
 - [Korantix](https://korantix.io): 🟢 Operational · HTTP 200 on `/api/health`
-- Public commits in the last 30 days: **65** · languages by code size: Python 79% · JavaScript 21%
+- Public commits in the last 30 days: **74** · languages by code size: Python 80% · JavaScript 20%
 
 ### Current engineering focus (last 7 days)
 
-- `agent-operating-model`: Release 0.14.0: held-out exam and policy 1.9.0 (#25)
-- `agent-operating-model`: Held-out exam: blind cases, counts-only output, ledger of looks (#23)
-- `agent-operating-model`: Adapters for other agent shells (0.13.0) (#22)
-- `agent-operating-model`: Observe mode and shadow policy (0.12.0) (#21)
-- `agent-operating-model`: Block fetches of cloud instance metadata endpoints (policy 1.8.0, 0.11.0) (#20)
+- `llm-gateway-privacy-routing`: docs: state the canary test counts as requests, not values (#2)
+- `agent-operating-model`: Docs: call the corpus cases, not evasion attempts; drop stale counts (#28)
+- `enterprise-infrastructure-lab`: Remove compiled Python files; correct license scope and FAQ (#9)
+- `it-leadership-playbooks`: Remove compiled Python files; correct license scope and FAQ (#9)
+- `agent-operating-model`: Judge scheduling and messaging tools, add the outcome log and loop brake (0.16.0) (#29)
 
-_Last refreshed: 2026-12-21 13:42 UTC · public data only · [how](scripts/sync-profile.mjs)_
+_Last refreshed: 2026-12-23 03:52 UTC · public data only · [how](scripts/sync-profile.mjs)_
 <!-- END_DYNAMIC_PORTFOLIO -->
 
 ---
