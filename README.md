@@ -75,12 +75,6 @@ _Last refreshed: 2026-12-21 13:42 UTC · public data only · [how](scripts/sync-
 
 ---
 
-## Outside contributions
-
-- [mattabate/life-distributable](https://github.com/mattabate/life-distributable): reported a backup restore drill that never re-ran after setup ([#312](https://github.com/mattabate/life-distributable/issues/312), fixed in v1.5.4) and audit-trail rows written outside the state change's transaction ([#324](https://github.com/mattabate/life-distributable/issues/324), fixed in v1.6.4).
-
----
-
 ## How I work
 
 - Architecture should be operable, not only designed.
