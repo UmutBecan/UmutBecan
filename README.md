@@ -1,6 +1,6 @@
 # Umut Becan
 
-**IT infrastructure and operations lead · Microsoft 365 migrations · recovery, security and audits · Founder of [Korantix](https://korantix.io)**
+**IT infrastructure and operations · Microsoft 365 migrations · recovery, security and audits · Founder of [Korantix](https://korantix.io)**
 
 I have worked in IT since 2004, full time since 2010. I started at the support desk and in server rooms, then moved to private cloud operations, disaster recovery tests, IT audits, migrations and the IT side of separating a divested business. I publish the methods as open tools and playbooks, and I build Korantix, an email and domain security service. MSc in Computer Engineering.
 
@@ -12,7 +12,7 @@ I have worked in IT since 2004, full time since 2010. I started at the support d
 | **See a Microsoft 365 weekend migration** | Mail and calendars moved in one weekend, personal files the week after: what was agreed first, the schedule, and what I would check earlier. [Case study →](https://github.com/UmutBecan/it-leadership-playbooks/blob/main/case-studies/09-weekend-mail-and-file-migration.md) · [Migration kit →](https://github.com/UmutBecan/it-leadership-playbooks/tree/main/kits/microsoft-365-weekend-migration) |
 | **Scan a domain with Korantix** | Free, no sign-up: a score, what to fix first and, where possible, the DNS record to publish. Public data only. [korantix.io →](https://korantix.io) |
 
-Hiring for an IT infrastructure role, planning a Microsoft 365 migration, or reviewing a domain's email security? [Message me on LinkedIn](https://www.linkedin.com/in/umutbecan).
+Planning a Microsoft 365 migration or reviewing a domain's email security? [Message me on LinkedIn](https://www.linkedin.com/in/umutbecan).
 
 ---
 
@@ -33,7 +33,7 @@ Checks SPF, DMARC, MTA-STS, TLS-RPT, DKIM by selector, TLS, HTTP headers, name s
 Open the [Microsoft 365 Weekend Migration Kit](https://github.com/UmutBecan/it-leadership-playbooks/tree/main/kits/microsoft-365-weekend-migration) and calculate your batch plan and latest go/no-go time from your own rehearsal speed.
 
 **[enterprise-infrastructure-lab](https://github.com/UmutBecan/enterprise-infrastructure-lab)** · for infrastructure engineers who want designs they can test<br>
-Run a [restore drill](https://github.com/UmutBecan/enterprise-infrastructure-lab#run-a-restore-drill) on sample data. It compares the restored files with the originals and shows how long the restore took.
+Run a [restore drill](https://github.com/UmutBecan/enterprise-infrastructure-lab#run-a-restore-drill) on sample data. It compares the restored files with the originals and says PASS or FAIL. It can also measure the restore time against a target.
 
 **[agent-operating-model](https://github.com/UmutBecan/agent-operating-model)** · for teams using AI coding agents<br>
 Clone it and try the [Claude Code permissions demo](https://github.com/UmutBecan/agent-operating-model/tree/main/examples/claude-code-permissions): each command is allowed, sent to you for approval, or blocked. Also installs as a Claude Code plugin. It is one layer, not a sandbox.
