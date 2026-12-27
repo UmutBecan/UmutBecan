@@ -2,7 +2,7 @@
 
 **IT Manager: infrastructure and operations, recovery, audits, budgets and suppliers**
 
-I have worked in IT full time since 2010, with more than four years in IT management. Before that management work I set up and ran servers, storage, networks and e-mail myself. I ran a private cloud day to day together with its hosting provider. MSc in Computer Engineering, BA in Business Administration.
+I have worked in IT full time since 2010, with more than four years in IT management. Before moving into management I set up and ran servers, storage, networks and e-mail myself. As a manager I ran a private cloud day to day with its hosting provider. MSc in Computer Engineering, BA in Business Administration.
 
 ## Experience and working files
 
