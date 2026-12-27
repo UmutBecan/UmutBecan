@@ -17,14 +17,14 @@ async function health() {
   // No response time in the text: it changes on every run and would create a commit every six hours.
   try {
     const res = await fetch(HEALTH_URL, { signal: AbortSignal.timeout(10_000), headers: { "user-agent": `${USER}-profile-sync` } });
-    return res.ok ? "🟢 Operational" : "🟠 Degraded";
+    return res.ok ? "operational" : "degraded";
   } catch {
-    return "🔴 Not reachable from GitHub Actions at the last check";
+    return "not reachable from GitHub Actions at the last check";
   }
 }
 
 async function build() {
-  return `Status: ${await health()}`;
+  return `korantix.io status: ${await health()}`;
 }
 
 const readme = await readFile(README, "utf8");
