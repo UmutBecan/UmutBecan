@@ -24,7 +24,7 @@ I set priorities and assigned the daily work of support teams, including support
 
 **Migrations**<br>
 I ran a weekend move of mail and calendars to Microsoft 365, with personal files moved to the company file server the week after. I also coordinated the suppliers when an ERP database moved to a high-availability cluster.<br>
-[Notes from that weekend](https://github.com/UmutBecan/it-leadership-playbooks/blob/main/case-studies/09-weekend-mail-and-file-migration.md) · [weekend migration kit](https://github.com/UmutBecan/it-leadership-playbooks/tree/main/kits/microsoft-365-weekend-migration) · [file copy check](https://github.com/UmutBecan/it-leadership-playbooks/tree/main/kits/file-server-migration)
+[Notes from the mail move](https://github.com/UmutBecan/it-leadership-playbooks/blob/main/case-studies/09-weekend-mail-and-file-migration.md) · [weekend migration kit](https://github.com/UmutBecan/it-leadership-playbooks/tree/main/kits/microsoft-365-weekend-migration) · [file copy check](https://github.com/UmutBecan/it-leadership-playbooks/tree/main/kits/file-server-migration)
 
 **Separating a sold business**<br>
 I coordinated the IT side with suppliers and the buyer's IT team.<br>
@@ -38,9 +38,9 @@ The notes are generalized: no employer, supplier or system is described. All of 
 
 ## Hands-on work
 
-- [A backup that failed on a full disk](https://github.com/UmutBecan/enterprise-infrastructure-lab/blob/main/docs/backup-capacity-incident.md), and the guard script that made it worse. From [my own small virtualization lab](https://github.com/UmutBecan/enterprise-infrastructure-lab).
+- [A backup that failed on a full disk](https://github.com/UmutBecan/enterprise-infrastructure-lab/blob/main/docs/backup-capacity-incident.md), and the guard script that made it worse. From my own small virtualization lab; the repository around it has [reference designs and a restore drill](https://github.com/UmutBecan/enterprise-infrastructure-lab).
 - [Check a domain from the command line](https://github.com/UmutBecan/security-operations-toolkit): e-mail protection, TLS, web headers and DNS. Read-only.
-- AI tooling: [approval rules for coding agents](https://github.com/UmutBecan/agent-operating-model) and [keeping sensitive requests on a local model](https://github.com/UmutBecan/llm-gateway-privacy-routing).
+- AI tooling: [approval rules for coding agents](https://github.com/UmutBecan/agent-operating-model) and [keeping requests detected as sensitive on a local model](https://github.com/UmutBecan/llm-gateway-privacy-routing).
 
 ## Korantix
 
