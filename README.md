@@ -34,7 +34,7 @@ I coordinated the IT side with suppliers and the buyer's IT team.<br>
 I managed a renewal with the supplier: switches, wireless, firewall, cabling and the change-over.<br>
 [Network renewal and cut-over note](https://github.com/UmutBecan/it-leadership-playbooks/blob/main/case-studies/03-office-network-renewal.md)
 
-The notes are generalized: no employer, supplier or system is described. All of them are in [it-leadership-playbooks](https://github.com/UmutBecan/it-leadership-playbooks).
+The notes are generalized: no employer, customer or supplier is described. All of them are in [it-leadership-playbooks](https://github.com/UmutBecan/it-leadership-playbooks).
 
 ## Hands-on work
 
