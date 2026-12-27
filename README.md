@@ -10,7 +10,7 @@ I have worked in IT since 2004, full time since 2010, with more than four years 
 |---|---|
 | **Plan a Microsoft 365 weekend migration** | Mail and calendars moved in one weekend, personal files to the company file server the week after: what was agreed first, the schedule, and what I would check earlier. [Method note →](https://github.com/UmutBecan/it-leadership-playbooks/blob/main/case-studies/09-weekend-mail-and-file-migration.md) · [Migration kit →](https://github.com/UmutBecan/it-leadership-playbooks/tree/main/kits/microsoft-365-weekend-migration) |
 | **Scan a domain with Korantix** | Free, no sign-up: a score, what to fix first and, where possible, the DNS record to publish. Public data only. [korantix.io →](https://korantix.io) |
-| **For IT teams: check a domain from the command line** | `npx github:UmutBecan/security-operations-toolkit yourdomain.com` checks email protection, TLS, web headers and DNS. Read-only, no install. [Repository →](https://github.com/UmutBecan/security-operations-toolkit) |
+| **For IT teams: check a domain from the command line** | `npx github:UmutBecan/security-operations-toolkit yourdomain.com` checks email protection, TLS, web headers and DNS. Read-only. Needs Node.js 20 or later and Git. [Repository →](https://github.com/UmutBecan/security-operations-toolkit) |
 
 Planning a Microsoft 365 migration or reviewing a domain's email security? [Message me on LinkedIn](https://www.linkedin.com/in/umutbecan), in Turkish or English, with your current mail platform or domain and your target date.
 
@@ -39,8 +39,8 @@ Run a [restore drill](https://github.com/UmutBecan/enterprise-infrastructure-lab
 **[agent-operating-model](https://github.com/UmutBecan/agent-operating-model)** · for teams using AI coding agents<br>
 Clone it and try the [Claude Code permissions demo](https://github.com/UmutBecan/agent-operating-model/tree/main/examples/claude-code-permissions): each command is allowed, sent to you for approval, or blocked. Also installs as a Claude Code plugin. It is one layer, not a sandbox.
 
-**[llm-gateway-privacy-routing](https://github.com/UmutBecan/llm-gateway-privacy-routing)** · for teams that must keep personal or regulated data in their own network<br>
-Clone it and run `python examples/demo.py` (no API keys). When your own model is down, a sensitive request is refused, not sent to the cloud. In the test, 1128 synthetic sensitive requests go through 12 scenarios and 0 reach a cloud provider.
+**[llm-gateway-privacy-routing](https://github.com/UmutBecan/llm-gateway-privacy-routing)** · for engineers who want to see a fail-closed, local-first routing pattern<br>
+Clone it and run `python examples/demo.py` (no API keys). When your own model is down, a sensitive request is refused, not sent to the cloud. In the test, 94 synthetic texts written for these rules go through 12 scenarios (1128 requests) and 0 reach a cloud provider. Detection uses fixed rules and does not find names or postal addresses.
 
 ---
 
