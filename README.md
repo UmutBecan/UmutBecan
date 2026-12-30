@@ -49,7 +49,7 @@ I also build [Korantix](https://korantix.io), a domain and e-mail security servi
 <!-- START_DYNAMIC_PORTFOLIO -->
 korantix.io status: operational
 
-_Last refreshed: 2026-12-23 12:49 UTC · public data only · [how](scripts/sync-profile.mjs)_
+_Last refreshed: 2026-12-30 13:17 UTC · public data only · [how](scripts/sync-profile.mjs)_
 <!-- END_DYNAMIC_PORTFOLIO -->
 
 <details>
